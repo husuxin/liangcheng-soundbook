@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1e3936"><title>两城声帖 · 上海话与粤语</title><link rel="stylesheet" href="style.css"><script defer src="cards.js"></script><script defer src="app.js"></script><script defer src="foundation.js"></script></head>
+<body><header><div class="bar"><a href="./" class="brand"><i aria-hidden="true">声</i>两城声帖</a><span class="headernote">上海话 × 粤语</span><button id="review">复习夹 <span id="count">0</span></button></div></header>
+<main><div class="top"><div><p class="eyebrow">随身方言练习册</p><h1>听一句，学一句<span>。</span></h1></div><div class="switch" aria-label="选择方言"><button data-lang="sh">上海话</button><button data-lang="hk">粤语</button></div></div>
+<div class="guide-entry"><div><strong id="guideLabel">发音入门</strong><p>先听出差别，再开口跟读。</p></div><button id="openGuide">开始发音课</button></div>
+<section class="studio" aria-label="当前练习卡"><div class="cover"><div class="coverline"><span id="dialect"></span><span id="counter"></span></div>
+<div class="cassette" aria-hidden="true"><div class="screw tl"></div><div class="screw tr"></div><div class="screw bl"></div><div class="screw br"></div><div class="sticker"><div class="hand" id="artTitle"></div><div class="stripe"></div><div class="tape"><b></b><em></em><b></b></div></div><div class="base"></div></div>
+<div class="coverline bottomline"><span id="unitlabel"></span><span class="bars" aria-hidden="true">▂▃▆▅▇▃▂▅▃</span></div></div>
+<div class="lesson"><div class="row"><span class="eyebrow" id="mode"></span><button class="save" id="save"></button></div>
+<div id="wordarea"><h2 id="word"></h2><p class="roman" id="roman"></p><p class="meaning" id="meaning"></p></div>
+<p class="tip" id="tip"></p>
+<div class="actions" id="actions"></div><div id="recarea"></div><p id="feedback" role="status"></p>
+<div class="stepbar"><button id="prev">上一张</button><button id="test">遮住原文自测</button><button id="next">下一张</button></div>
+</div></section>
+<section class="shelf"><div class="row"><h2 id="shelftitle">场景目录</h2><span id="progress"></span></div><div id="units"></div><div id="list"></div></section>
+<details id="sources"><summary>录音、例句与使用说明</summary><p>粤语卡片附香港语言学学会粤拼，数字 1–6 标记声调。上海话练习请跟整词、整句录音模仿。各地、各代说话人的用字和发音会有差异。</p><p>沪语入门四条采用 Wikimedia Commons 提供的 MP3 转码，保留完整录音。其余沪语例句可在 Tatoeba 原句页点扬声器收听。粤语录音由 Tatoeba 的 cantonesespoken 录制，按 CC BY 4.0 使用。</p><p>部分例句文字来自 Tatoeba 社区，普通话释义与学习提示为本站编写。<a href="https://tatoeba.org/en/downloads" target="_blank" rel="noopener">语料说明</a> · <a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noopener">文字许可 CC BY 2.0 FR</a> · <a href="https://jyutping.org/" target="_blank" rel="noopener">粤拼说明</a></p><div id="credit"></div><p>复习夹与学习进度保存在当前浏览器。跟读录音仅供本次回放，换卡后清除。</p></details></main>
+<dialog id="drawer"><div class="row"><h2>我的复习夹</h2><button id="close">关闭</button></div><p>选一张卡，先用方言说出它的意思，再翻开核对。</p><div id="savedlist"></div></dialog>
+<dialog id="foundation"><div class="row"><h2 id="guideTitle"></h2><button id="guideClose">关闭</button></div><div id="lessonSteps"></div><div id="guideBody"></div><p id="guideStatus" role="status"></p><div id="guideNav"></div></dialog></body></html>
